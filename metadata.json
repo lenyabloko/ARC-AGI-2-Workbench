@@ -1,0 +1,6 @@
+{
+  "name": "ARC-AGI-2 Workbench",
+  "description": "Program synthesis and puzzle-solving workbench for ARC-AGI-2 tasks with deterministic train-pair verification and Google Drive integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
